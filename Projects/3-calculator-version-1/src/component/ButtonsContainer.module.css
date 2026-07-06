@@ -1,0 +1,17 @@
+.button{
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 45px;
+  height: 45px;
+  background-color: white;
+  margin: 3px;
+}
+.button:hover{
+  background-color: lightgray;
+  cursor: pointer;
+}
+.button_container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
